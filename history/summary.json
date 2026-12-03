@@ -44,7 +44,7 @@
     "uptime": "95.35%",
     "uptimeDay": "98.92%",
     "uptimeWeek": "99.67%",
-    "uptimeMonth": "88.89%",
+    "uptimeMonth": "88.90%",
     "uptimeYear": "95.35%",
     "time": 1512,
     "timeDay": 440,
@@ -129,16 +129,16 @@
     "url": "https://odin6.9capi.com/graphql",
     "icon": "https://icons.duckduckgo.com/ip3/odin6.9capi.com.ico",
     "slug": "odin-rpc-9capi-6",
-    "status": "down",
+    "status": "up",
     "uptime": "99.64%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.13%",
+    "uptimeDay": "99.57%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.12%",
     "uptimeYear": "99.64%",
     "time": 542,
-    "timeDay": 416,
-    "timeWeek": 525,
-    "timeMonth": 537,
+    "timeDay": 418,
+    "timeWeek": 515,
+    "timeMonth": 534,
     "timeYear": 542,
     "dailyMinutesDown": {
       "2026-04-07": 17,
@@ -164,7 +164,7 @@
       "2026-09-24": 14,
       "2026-10-30": 88,
       "2026-11-12": 380,
-      "2026-12-03": 1
+      "2026-12-03": 6
     }
   },
   {
@@ -253,7 +253,7 @@
       "2026-05-31": 1440,
       "2026-06-06": 99,
       "2026-06-08": 37,
-      "2026-12-03": 896,
+      "2026-12-03": 903,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -434,9 +434,9 @@
     "slug": "heimdall-rpc-9capi-6",
     "status": "down",
     "uptime": "99.64%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.64%",
     "time": 615,
     "timeDay": 442,
@@ -469,7 +469,7 @@
       "2026-09-29": 17,
       "2026-10-07": 15,
       "2026-10-30": 78,
-      "2026-12-03": 0
+      "2026-12-03": 7
     }
   },
   {
