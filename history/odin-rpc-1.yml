@@ -1,7 +1,7 @@
 url: https://odin-rpc-1.nine-chronicles.com/graphql
-status: degraded
+status: down
 code: 502
-responseTime: 32179
-lastUpdated: 2026-12-08T06:52:55.717Z
+responseTime: 460
+lastUpdated: 2026-12-08T06:57:51.423Z
 startTime: 2026-04-07T05:38:53.944Z
 generator: Upptime <https://github.com/upptime/upptime>
