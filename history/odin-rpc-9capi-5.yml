@@ -1,7 +1,7 @@
 url: https://odin5.9capi.com/graphql
-status: up
-code: 400
-responseTime: 716
-lastUpdated: 2026-12-10T07:47:38.399Z
+status: down
+code: 502
+responseTime: 405
+lastUpdated: 2026-12-10T10:39:27.418Z
 startTime: 2026-04-07T05:38:56.854Z
 generator: Upptime <https://github.com/upptime/upptime>
