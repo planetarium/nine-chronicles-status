@@ -41,17 +41,17 @@
     "url": "https://odin5.9capi.com/graphql",
     "icon": "https://icons.duckduckgo.com/ip3/odin5.9capi.com.ico",
     "slug": "odin-rpc-9capi-5",
-    "status": "down",
+    "status": "up",
     "uptime": "95.47%",
-    "uptimeDay": "90.59%",
-    "uptimeWeek": "95.77%",
-    "uptimeMonth": "97.88%",
+    "uptimeDay": "89.74%",
+    "uptimeWeek": "95.65%",
+    "uptimeMonth": "97.85%",
     "uptimeYear": "95.47%",
-    "time": 1550,
-    "timeDay": 459,
-    "timeWeek": 586,
-    "timeMonth": 1758,
-    "timeYear": 1550,
+    "time": 1548,
+    "timeDay": 495,
+    "timeWeek": 588,
+    "timeMonth": 1745,
+    "timeYear": 1548,
     "dailyMinutesDown": {
       "2026-04-08": 85,
       "2026-04-09": 261,
@@ -128,7 +128,7 @@
       "2026-12-12": 58,
       "2026-12-20": 29,
       "2026-12-19": 262,
-      "2026-12-22": 136
+      "2026-12-22": 148
     }
   },
   {
@@ -138,9 +138,9 @@
     "slug": "odin-rpc-9capi-6",
     "status": "down",
     "uptime": "99.10%",
-    "uptimeDay": "95.16%",
-    "uptimeWeek": "79.29%",
-    "uptimeMonth": "95.23%",
+    "uptimeDay": "94.26%",
+    "uptimeWeek": "79.16%",
+    "uptimeMonth": "95.20%",
     "uptimeYear": "99.10%",
     "time": 540,
     "timeDay": 447,
@@ -173,7 +173,7 @@
       "2026-11-12": 380,
       "2026-12-19": 1411,
       "2026-12-18": 607,
-      "2026-12-22": 70
+      "2026-12-22": 83
     }
   },
   {
@@ -245,11 +245,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/heimdall-rpc-2.nine-chronicles.com.ico",
     "slug": "heimdall-rpc-2",
     "status": "down",
-    "uptime": "25.64%",
+    "uptime": "25.63%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "25.64%",
+    "uptimeYear": "25.63%",
     "time": 1104,
     "timeDay": 507,
     "timeWeek": 505,
@@ -263,7 +263,7 @@
       "2026-05-31": 1440,
       "2026-06-06": 99,
       "2026-06-08": 37,
-      "2026-12-22": 319,
+      "2026-12-22": 332,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -463,9 +463,9 @@
     "slug": "heimdall-rpc-9capi-6",
     "status": "down",
     "uptime": "99.64%",
-    "uptimeDay": "95.19%",
-    "uptimeWeek": "99.31%",
-    "uptimeMonth": "99.79%",
+    "uptimeDay": "94.29%",
+    "uptimeWeek": "99.18%",
+    "uptimeMonth": "99.76%",
     "uptimeYear": "99.64%",
     "time": 607,
     "timeDay": 432,
@@ -499,7 +499,7 @@
       "2026-10-07": 15,
       "2026-10-30": 78,
       "2026-12-03": 22,
-      "2026-12-22": 69
+      "2026-12-22": 82
     }
   },
   {
