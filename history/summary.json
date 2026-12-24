@@ -41,17 +41,17 @@
     "url": "https://odin5.9capi.com/graphql",
     "icon": "https://icons.duckduckgo.com/ip3/odin5.9capi.com.ico",
     "slug": "odin-rpc-9capi-5",
-    "status": "down",
+    "status": "up",
     "uptime": "95.50%",
-    "uptimeDay": "95.80%",
-    "uptimeWeek": "95.18%",
+    "uptimeDay": "95.68%",
+    "uptimeWeek": "95.16%",
     "uptimeMonth": "97.86%",
     "uptimeYear": "95.50%",
-    "time": 1574,
-    "timeDay": 7559,
-    "timeWeek": 1419,
-    "timeMonth": 1944,
-    "timeYear": 1574,
+    "time": 1572,
+    "timeDay": 5802,
+    "timeWeek": 1385,
+    "timeMonth": 1927,
+    "timeYear": 1572,
     "dailyMinutesDown": {
       "2026-04-08": 85,
       "2026-04-09": 261,
@@ -129,7 +129,7 @@
       "2026-12-20": 29,
       "2026-12-19": 262,
       "2026-12-22": 135,
-      "2026-12-24": 60
+      "2026-12-24": 62
     }
   },
   {
@@ -264,7 +264,7 @@
       "2026-05-31": 1440,
       "2026-06-06": 99,
       "2026-06-08": 37,
-      "2026-12-24": 867,
+      "2026-12-24": 869,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
