@@ -1,7 +1,7 @@
 url: https://heimdall6.9capi.com/graphql
-status: up
+status: degraded
 code: 400
-responseTime: 456
-lastUpdated: 2027-01-02T15:29:12.097Z
+responseTime: 25013
+lastUpdated: 2027-01-02T15:38:54.912Z
 startTime: 2026-04-13T04:59:15.771Z
 generator: Upptime <https://github.com/upptime/upptime>
