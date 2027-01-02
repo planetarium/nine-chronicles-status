@@ -264,7 +264,7 @@
       "2026-05-31": 1440,
       "2026-06-06": 99,
       "2026-06-08": 37,
-      "2027-01-02": 1066,
+      "2027-01-02": 1067,
       "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
@@ -473,17 +473,17 @@
     "url": "https://heimdall6.9capi.com/graphql",
     "icon": "https://icons.duckduckgo.com/ip3/heimdall6.9capi.com.ico",
     "slug": "heimdall-rpc-9capi-6",
-    "status": "down",
+    "status": "up",
     "uptime": "99.52%",
-    "uptimeDay": "90.26%",
-    "uptimeWeek": "98.61%",
+    "uptimeDay": "90.21%",
+    "uptimeWeek": "98.60%",
     "uptimeMonth": "98.66%",
     "uptimeYear": "99.52%",
-    "time": 949,
-    "timeDay": 6064,
-    "timeWeek": 4906,
-    "timeMonth": 2588,
-    "timeYear": 949,
+    "time": 948,
+    "timeDay": 5837,
+    "timeWeek": 4763,
+    "timeMonth": 2556,
+    "timeYear": 948,
     "dailyMinutesDown": {
       "2026-04-14": 41,
       "2026-04-16": 44,
@@ -512,7 +512,7 @@
       "2026-10-30": 78,
       "2026-12-03": 22,
       "2026-12-22": 426,
-      "2027-01-02": 140
+      "2027-01-02": 141
     }
   },
   {
